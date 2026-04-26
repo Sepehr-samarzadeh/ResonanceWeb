@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resonance — Match Through Music</title>
+  <meta name="description" content="Resonance matches you with people who share your music taste. Discover connections through the songs you love.">
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Resonance — Match Through Music">
+  <meta property="og:description" content="Resonance connects you with people who share your music taste. Listen, discover, and find your people.">
+  <meta property="og:image" content="pic/resonance-icon-512.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Resonance — Match Through Music">
+  <meta name="twitter:description" content="Match with people who share your music taste.">
+  <meta name="twitter:image" content="pic/resonance-icon-512.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="pic/resonance-icon-256.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="pic/resonance-icon-512.png">
+  <link rel="apple-touch-icon" href="pic/resonance-icon-256.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    // Force scroll to top on page load/refresh
+    if (history.scrollRestoration) {
+      history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+  </script>
+</head>
+<body>
+
+  <!-- Floating particles -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <img src="pic/resonance-icon-256.png" alt="Resonance" class="nav-logo-img">
+        <span>Resonance</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-mesh">
+      <div class="mesh-blob mesh-blob-1"></div>
+      <div class="mesh-blob mesh-blob-2"></div>
+      <div class="mesh-blob mesh-blob-3"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Now matching in real-time
+      </div>
+      <h1>Match Through <span class="accent">Music</span></h1>
+      <p class="hero-slogan">Music Connects, Resonance Proves It</p>
+      <p class="hero-subtitle">
+        Resonance connects you with people who share your music taste.
+        Listen, discover, and find your people — one song at a time.
+      </p>
+      <div class="hero-cta">
+        <!-- Replace # with your App Store link once published -->
+        <a href="#" class="btn btn-primary">
+          <svg class="apple-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+          </svg>
+          Download on the App Store
+        </a>
+      </div>
+      <div class="hero-screenshots" id="heroScreenshots">
+        <div class="screenshot-phone">
+          <img src="pic/IMG_2868.PNG" alt="Resonance app screenshot" loading="lazy">
+        </div>
+        <div class="screenshot-phone screenshot-center">
+          <img src="pic/IMG_2869.PNG" alt="Resonance app screenshot" loading="lazy">
+        </div>
+        <div class="screenshot-phone">
+          <img src="pic/IMG_2870.PNG" alt="Resonance app screenshot" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works — Steps -->
+  <section class="steps-section">
+    <div class="container">
+      <h2 class="reveal">How It Works</h2>
+      <p class="section-subtitle reveal reveal-delay-1">Three simple steps to find your people.</p>
+      <div class="steps-grid">
+        <div class="step-card reveal reveal-delay-1">
+          <div class="step-number">1</div>
+          <h3>Connect Apple Music</h3>
+          <p>Link your account and let Resonance learn your listening habits and taste.</p>
+        </div>
+        <div class="step-connector reveal reveal-delay-2"></div>
+        <div class="step-card reveal reveal-delay-2">
+          <div class="step-number">2</div>
+          <h3>Get Matched</h3>
+          <p>We find people listening to the same songs or who share your music DNA.</p>
+        </div>
+        <div class="step-connector reveal reveal-delay-3"></div>
+        <div class="step-card reveal reveal-delay-3">
+          <div class="step-number">3</div>
+          <h3>Start Talking</h3>
+          <p>Every conversation starts with a song you both love. No awkward intros.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="reveal">Explore Features</h2>
+      <p class="section-subtitle reveal reveal-delay-1">Your music taste says more about you than any bio ever could.</p>
+
+      <div class="features-grid">
+
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">&#127911;</div>
+          <h3>Listen</h3>
+          <p>Play music in the app or through Apple Music. Resonance sees what you're vibing to in real time.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">&#10024;</div>
+          <h3>Match</h3>
+          <p>Get matched with people listening to the same song right now, or who share your long-term taste profile.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">&#128172;</div>
+          <h3>Connect</h3>
+          <p>Start a conversation with your matches. Every connection starts with a song you both love.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">&#127908;</div>
+          <h3>Taste Profile</h3>
+          <p>Your favorite artists, genres, and listening habits build a unique taste profile that powers smarter matches.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">&#128269;</div>
+          <h3>Discover</h3>
+          <p>Browse profiles, explore shared music tastes, and send friend requests to people who get your sound.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">&#128274;</div>
+          <h3>Safe &amp; Private</h3>
+          <p>Report and block users anytime. Your email and personal data are never shared with other users.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="reveal">Find Your <span class="accent">People</span></h2>
+      <p class="reveal reveal-delay-1">Download Resonance and start matching through music today.</p>
+      <a href="#" class="btn btn-primary reveal reveal-delay-2">
+        <svg class="apple-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+        </svg>
+        Download on the App Store
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <img src="pic/resonance-icon-256.png" alt="Resonance" class="footer-logo-img">
+        <span class="footer-brand">Resonance</span>
+      </div>
+      <p class="footer-slogan">Music Connects, Resonance Proves It</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Resonance. All rights reserved. Created by Sepehr Samarzadeh.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Floating light particles
+    (function createParticles() {
+      const container = document.getElementById('particles');
+      if (!container) return;
+
+      const colors = [
+        'rgba(252, 60, 68, 0.3)',   // red
+        'rgba(252, 60, 68, 0.15)',   // faint red
+        'rgba(88, 86, 214, 0.2)',    // indigo
+        'rgba(255, 149, 0, 0.15)',   // orange
+        'rgba(252, 60, 68, 0.08)',   // very faint red
+      ];
+
+      const count = window.innerWidth < 768 ? 12 : 20;
+
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('div');
+        p.classList.add('particle');
+
+        const size = Math.random() * 6 + 3;
+        const x = Math.random() * 100;
+        const duration = Math.random() * 14 + 10;
+        const delay = Math.random() * 12;
+        const color = colors[Math.floor(Math.random() * colors.length)];
+        const drift = (Math.random() - 0.5) * 120;
+
+        p.style.width = size + 'px';
+        p.style.height = size + 'px';
+        p.style.left = x + '%';
+        p.style.background = color;
+        p.style.boxShadow = `0 0 ${size * 3}px ${color}`;
+        p.style.animationDuration = duration + 's';
+        p.style.animationDelay = delay + 's';
+        p.style.setProperty('--drift', drift + 'px');
+
+        container.appendChild(p);
+      }
+    })();
+
+    // Mobile hamburger menu
+    (function initHamburger() {
+      const btn = document.getElementById('navHamburger');
+      const links = document.getElementById('navLinks');
+      if (!btn || !links) return;
+
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('active');
+        links.classList.toggle('open');
+      });
+
+      links.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          btn.classList.remove('active');
+          links.classList.remove('open');
+        });
+      });
+    })();
+
+    // 3D tilt on phone screenshots
+    (function initTilt() {
+      const container = document.getElementById('heroScreenshots');
+      if (!container || window.innerWidth < 768) return;
+
+      const phones = container.querySelectorAll('.screenshot-phone');
+
+      container.addEventListener('mousemove', (e) => {
+        const rect = container.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+
+        phones.forEach((phone) => {
+          const isCenter = phone.classList.contains('screenshot-center');
+          const intensity = isCenter ? 8 : 12;
+          const rotateY = x * intensity;
+          const rotateX = -y * intensity;
+          phone.style.transform = `${isCenter ? 'scale(1)' : 'scale(0.85)'} perspective(800px) rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+        });
+      });
+
+      container.addEventListener('mouseleave', () => {
+        phones.forEach((phone) => {
+          const isCenter = phone.classList.contains('screenshot-center');
+          phone.style.transform = isCenter ? 'scale(1)' : 'scale(0.85)';
+        });
+      });
+    })();
+
+    // Glowing mouse-follow on feature cards
+    (function initCardGlow() {
+      if (window.innerWidth < 768) return;
+
+      document.querySelectorAll('.feature-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          card.style.setProperty('--glow-x', x + 'px');
+          card.style.setProperty('--glow-y', y + 'px');
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
